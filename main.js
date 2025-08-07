@@ -54,6 +54,8 @@
     console.log("You have written something wrong!!")
   };
 
+
+console.log("Thank you for using the calculator!");
   // end of the code
   // 2nd end of the code
   // end of the code (2nd editing)
